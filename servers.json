@@ -1,13 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
+  "revision": 2,
   "defaultServerId": "worker-test",
   "servers": [
     {
       "id": "worker-test",
       "name": "Тестовый Worker",
       "origin": "https://185.162.126.109",
-      "authMode": "account"
+      "authMode": "account",
+      "country": "IL"
     }
   ]
 }
